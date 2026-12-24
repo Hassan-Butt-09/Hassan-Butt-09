@@ -1,16 +1,13 @@
-## Hi there 👋
+# Muhammad Hassan Butt
 
-<!--
-**Hassan-Butt-09/Hassan-Butt-09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer building Python systems and taking them to production. Based in Pakistan (UTC+5) and open to remote work.
 
-Here are some ideas to get you started:
+**What I've built**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Hive Guard:** a 7-class YOLOv11 detector for honey bees and Varroa mites, trained on field images I collected myself.
+- **Temar HMS:** a 10-module hospital system in FastAPI and React, deployed with Docker on the hospital's network.
+- **BandUp:** a free IELTS study coach. [Try it](https://hassan-butt-09.github.io/bandup/)
+
+**Tools:** Python, FastAPI, PyTorch, YOLOv11, OpenCV, PostgreSQL, Redis, React, Docker
+
+[Portfolio](https://hassan-butt-09.github.io/Hassan-Butt-09/) | [LinkedIn](https://www.linkedin.com/in/hassan-butt-131001294) | muhammadhassanbutt09@gmail.com
